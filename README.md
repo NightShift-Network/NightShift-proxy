@@ -31,7 +31,7 @@ For management after setup, use `sudo ./setup.sh --start`, `--stop`, `--restart`
 
 ## Usage stats
 
-NightShift counts visits with its own Umami analytics server. Each person can turn this off in **Settings > Privacy & safety**, and it stays off in browsers that send Do Not Track or Global Privacy Control. To turn it off for everyone on your server, install with `--no-analytics`, or run `sudo ./setup.sh --disable-analytics` on a running install. For Node.js or Docker Compose, set `NIGHTSHIFT_ANALYTICS=off` in the environment.
+Anonymous usage stats are off by default, and guided setup asks whether to turn them on to help improve NightShift. When they are on, visits are counted by NightShift's own Umami analytics server. The stats include your site's domain name. Each person can still turn this off in **Settings > Privacy & safety**, and it stays off in browsers that send Do Not Track or Global Privacy Control. To turn it on without the question, install with `--analytics`, or run `sudo ./setup.sh --enable-analytics` on a running install; `--disable-analytics` turns it off again. For Node.js or Docker Compose, set `NIGHTSHIFT_ANALYTICS=on` in the environment.
 
 ## Run with Node.js
 
@@ -92,4 +92,4 @@ For a Node.js install, pull the latest proxy repository changes, run `npm instal
 
 ## Source code
 
-Browse the readable code, report issues, or contribute at [NightShift-source](https://github.com/NightShift-Network/NightShift-source). The frontend in `public/` is generated from that repository. This release was built from source commit `a5d925129b459718b2040a5dc028cc80581cac8d`.
+Browse the readable code, report issues, or contribute at [NightShift-source](https://github.com/NightShift-Network/NightShift-source). The frontend in `public/` is generated from that repository. This release was built from source commit `b06f82a7db53c4fe78cfc2299bda983c4cebb67a`.
