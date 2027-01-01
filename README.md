@@ -29,6 +29,10 @@ The setup script installs Docker, Nginx, and Certbot as needed, starts NightShif
 
 For management after setup, use `sudo ./setup.sh --start`, `--stop`, `--restart`, or `--logs`. To update the running installation after pulling new repository changes, run `sudo ./setup.sh --update`.
 
+## Usage stats
+
+NightShift counts visits with its own Umami analytics server. Each person can turn this off in **Settings > Privacy & safety**, and it stays off in browsers that send Do Not Track or Global Privacy Control. To turn it off for everyone on your server, install with `--no-analytics`, or run `sudo ./setup.sh --disable-analytics` on a running install. For Node.js or Docker Compose, set `NIGHTSHIFT_ANALYTICS=off` in the environment.
+
 ## Run with Node.js
 
 Requirements: Node.js and npm, plus network access for package installation and outbound Wisp connections.
@@ -88,4 +92,4 @@ For a Node.js install, pull the latest proxy repository changes, run `npm instal
 
 ## Source code
 
-Browse the readable code, report issues, or contribute at [NightShift-source](https://github.com/NightShift-Network/NightShift-source). The frontend in `public/` is generated from that repository. This release was built from source commit `bf42c3e088552b8899f7e96c77038a44568402c8`.
+Browse the readable code, report issues, or contribute at [NightShift-source](https://github.com/NightShift-Network/NightShift-source). The frontend in `public/` is generated from that repository. This release was built from source commit `201c0c79d4c2e3d96ea388ac9f5acae80c273fe9`.
